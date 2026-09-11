@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — En Erna</title>
+<meta name="description" content="Neem contact op met En Erna.">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="En Erna">
+<meta property="og:title" content="Contact — En Erna">
+<meta property="og:url" content="https://en-erna.nl/contact/">
+
+<link rel="canonical" href="https://en-erna.nl/contact/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%235b4be8'/><path d='M11 21a6 6 0 1 1 8.5-8.5' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round'/><circle cx='21.5' cy='20.5' r='2.4' fill='white'/></svg>">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Naar hoofdinhoud</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#5b4be8"></rect>
+        <path d="M11 21a6 6 0 1 1 8.5-8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+        <circle cx="21.5" cy="20.5" r="2.4" fill="#fff"></circle>
+      </svg>
+      En Erna
+    </a>
+
+    <nav class="nav" id="hoofdnavigatie" data-nav aria-label="Hoofdnavigatie">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="wie-ik-ben.html">Wie ik ben</a>
+      <a class="nav__link" href="index.html#aanbod">Aanbod</a>
+      <a class="nav__link" href="index.html#werkwijze">Werkwijze</a>
+      <a class="nav__link" href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--ghost btn--sm" href="#formulier">Bel me terug</a>
+      <a class="btn btn--primary btn--sm" href="#formulier">Plan een gesprek</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="hoofdnavigatie" aria-label="Menu openen">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="container page-head__inner">
+      <nav class="crumbs" aria-label="Kruimelpad">
+        <a href="index.html">Home</a> <span aria-hidden="true">/</span> Contact
+      </nav>
+      <h1>Contact</h1>
+      <p class="lead"><span class="ph">Eén of twee regels: hoe snel je reageert, en wat iemand
+      kan verwachten na het versturen van een bericht.</span></p>
+    </div>
+  </section>
+
+  <section class="section" id="formulier">
+    <div class="container split split--top">
+      <div class="split__copy">
+        <span class="eyebrow">Stuur een bericht</span>
+        <h2><span class="ph">Waar kan ik je mee helpen?</span></h2>
+
+        <form class="form" data-contact-form data-mailto="e-mailadres@en-erna.nl" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="naam">Naam</label>
+              <input id="naam" name="naam" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">E-mailadres</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="onderwerp">Onderwerp</label>
+            <select id="onderwerp" name="onderwerp">
+              <option>Kennismakingsgesprek</option>
+              <option>Vraag over het aanbod</option>
+              <option>Samenwerking</option>
+              <option>Iets anders</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="bericht">Je bericht</label>
+            <textarea id="bericht" name="bericht" required></textarea>
+          </div>
+
+          <p class="form__note">
+            Je gegevens worden alleen gebruikt om je vraag te beantwoorden.
+            Lees de <a href="#">privacyverklaring</a>.
+          </p>
+
+          <p class="form__status" data-form-status role="status" hidden></p>
+
+          <button class="btn btn--primary btn--block" type="submit">Verstuur bericht</button>
+        </form>
+      </div>
+
+      <div class="split__art">
+        <div class="detail-card">
+          <h3><span class="ph">Direct contact</span></h3>
+
+          <div class="detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+            <span>
+              <span class="detail__label">E-mail</span>
+              <span class="detail__value ph">e-mailadres@en-erna.nl</span>
+            </span>
+          </div>
+
+          <div class="detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5L16 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3z"></path></svg>
+            <span>
+              <span class="detail__label">Telefoon</span>
+              <span class="detail__value ph">+31 6 00 00 00 00</span>
+            </span>
+          </div>
+
+          <div class="detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"></path><circle cx="12" cy="10" r="2.6"></circle></svg>
+            <span>
+              <span class="detail__label">Adres</span>
+              <span class="detail__value ph">Straat 1, 0000 AA Plaatsnaam</span>
+            </span>
+          </div>
+
+          <div class="detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5.2l3.2 1.9" stroke-linecap="round"></path></svg>
+            <span>
+              <span class="detail__label">Bereikbaar</span>
+              <span class="detail__value ph">ma t/m vr, 09:00 – 17:00</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#5b4be8"></rect>
+            <path d="M11 21a6 6 0 1 1 8.5-8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+            <circle cx="21.5" cy="20.5" r="2.4" fill="#fff"></circle>
+          </svg>
+          En Erna
+        </a>
+        <p><span class="ph">Twee regels over En Erna, als afsluiting van de site.</span></p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.03-3.07-1.9-3.07-1.9 0-2.2 1.46-2.2 2.97V21H9z"></path></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"></circle></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.87.24-1.46 1.5-1.46H16.7V3.96c-.28-.04-1.24-.12-2.36-.12-2.34 0-3.94 1.43-3.94 4.05V10H7.7v3h2.7v8z"></path></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__title">Site</div>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="wie-ik-ben.html">Wie ik ben</a></li>
+          <li><a href="index.html#aanbod">Aanbod</a></li>
+          <li><a href="index.html#werkwijze">Werkwijze</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__title">Contact</div>
+        <ul class="footer__links">
+          <li><a href="contact.html">Contactformulier</a></li>
+          <li><a href="contact.html">Afspraak plannen</a></li>
+          <li><span class="ph">e-mailadres@en-erna.nl</span></li>
+          <li><span class="ph">+31 6 00 00 00 00</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__title">Goed om te weten</div>
+        <ul class="footer__links">
+          <li><a href="#">Algemene voorwaarden</a></li>
+          <li><a href="#">Privacyverklaring</a></li>
+          <li><span class="ph">KvK 00000000</span></li>
+          <li><span class="ph">BTW-id NL000000000B00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <span>© <span data-year>2026</span> En Erna. Alle rechten voorbehouden.</span>
+      <nav aria-label="Juridisch">
+        <a href="#">Privacy</a>
+        <a href="#">Voorwaarden</a>
+        <a href="#">Cookies</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
